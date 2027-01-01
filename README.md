@@ -1,4 +1,4 @@
-<img src="./assets/indore.svg" width="100%" alt="Shreyansh Tiwari · Software developer in Indore, India · Java, Spring Boot and PostgreSQL">
+<img src="./assets/indore.svg" width="100%" alt="Shreyansh Tiwari · Software developer in Indore, India · Java, Spring Boot and SQL">
 
 <!-- profile:begin -->
 <p align="center">
