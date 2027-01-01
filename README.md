@@ -43,10 +43,4 @@ Step through a sort or graph traversal, rewind to a specific decision and see ho
 
 <!-- activity:begin -->
 [**17** public repositories](https://github.com/Shreyanshtiwarii?tab=repositories) &nbsp;·&nbsp; **13** stars received
-
-**Latest pushes**
-
-- [LeetCode-Solutions](https://github.com/Shreyanshtiwarii/LeetCode-Solutions) · C++ · 01 Jan 2027
-- [Minor-Project](https://github.com/Shreyanshtiwarii/Minor-Project) · JavaScript · 27 Dec 2026
-- [Algorithm-Simulator](https://github.com/Shreyanshtiwarii/Algorithm-Simulator) · JavaScript · 16 Dec 2026
 <!-- activity:end -->

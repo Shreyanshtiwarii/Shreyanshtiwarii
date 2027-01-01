@@ -1438,7 +1438,7 @@
 </g>
 <text x="58" y="186" font-family="Segoe UI,Arial,sans-serif" font-weight="700" letter-spacing="-3" fill="#fffaf4" id="profile-name" font-size="75">Shreyansh Tiwari</text>
 <g font-family="Consolas,monospace" font-size="25" fill="#e0deff">
-<text x="63" y="243">Java<tspan fill="#b590fc">&#160;/&#160;</tspan>Spring Boot<tspan fill="#b590fc">&#160;/&#160;</tspan>PostgreSQL</text>
+<text x="63" y="243">Java<tspan fill="#b590fc">&#160;/&#160;</tspan>Spring Boot<tspan fill="#b590fc">&#160;/&#160;</tspan>SQL</text>
 </g>
 <g transform="translate(62 280)" fill="#a5b7db">
 <path d="M9 20C6 16 1 11 1 7a8 8 0 1 1 16 0c0 4-5 9-8 13z" fill="none" stroke="#a5b7db" stroke-width="2"/>

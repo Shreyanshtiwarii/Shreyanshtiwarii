@@ -3,7 +3,6 @@ import json
 import os
 import re
 import time
-from datetime import date
 from html import escape
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -100,19 +99,6 @@ def activity(user, repos):
         counts.append(f'[**{n:,}** ' + ("follower" if n == 1 else "followers")
                       + f']({root}?tab=followers)')
     lines = [' &nbsp;·&nbsp; '.join(counts)]
-    recent = [r for r in repos if r["name"].lower() != LOGIN.lower() and r["pushed_at"]
-              and not r["fork"] and not r["archived"] and r["size"] > 0]
-    recent.sort(key=lambda r: (r["pushed_at"], r["name"]), reverse=True)
-    if recent:
-        lines += ["", "**Latest pushes**", ""]
-    for repo in recent[:3]:
-        name = repo["name"]
-        if not re.fullmatch(r"[a-zA-Z0-9._-]+", name):
-            raise ValueError("Unexpected repository name")
-        day = date.fromisoformat(repo["pushed_at"][:10])
-        language = repo.get("language")
-        detail = (" · " + escape(language)) if language else ""
-        lines.append(f'- [{name}]({root}/{name}){detail} · {day:%d %b %Y}')
     return "\n".join(lines)
 
 
